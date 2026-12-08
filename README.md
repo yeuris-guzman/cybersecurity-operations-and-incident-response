@@ -2,13 +2,18 @@
 
 ## Project Overview
 
-A hands-on cybersecurity portfolio consisting of 14 guided training exercises focused on security operations, incident investigation, vulnerability management, threat analysis, network traffic analysis, and security remediation planning.
+A hands-on cybersecurity portfolio focused on security operations, incident investigation, vulnerability management, threat analysis, network traffic analysis, endpoint security, and security remediation planning.
 
-These exercises were completed during preparation for the CompTIA Cybersecurity Analyst (CySA+) CS0-003 certification.
+The portfolio consists of two complementary components:
 
-The portfolio demonstrates applied security analysis, structured investigation, evidence-based reasoning, and technical documentation skills relevant to Network Operations Center (NOC), Security Operations Center (SOC), technical support, and IT infrastructure roles.
+- 14 completed guided cybersecurity training exercises with individual technical documentation and video evidence.
+- A practical Windows endpoint hardening project performed on a personal Windows 10 Pro workstation.
 
-Each exercise includes structured documentation covering its scenario, objectives, investigation methodology, evidence interpretation, assessment results, technical considerations, and applicable security recommendations, accompanied by video evidence.
+The guided exercises were completed during preparation for the CompTIA Cybersecurity Analyst (CySA+) CS0-003 certification.
+
+The Windows endpoint hardening project demonstrates the practical application of security configuration review, firewall administration, service management, and preventive security controls outside the guided training environment.
+
+The portfolio demonstrates applied security analysis, structured investigation, evidence-based reasoning, system hardening, and technical documentation skills relevant to Network Operations Center (NOC), Security Operations Center (SOC), technical support, and IT infrastructure roles.
 
 ## Core Competencies
 
@@ -59,6 +64,20 @@ Each exercise includes structured documentation covering its scenario, objective
 - HTTP cookie security assessment
 - TLS certificate trust and lifecycle analysis
 
+### Windows Endpoint Security and Hardening
+
+- PowerShell-based system and network inspection
+- Windows Defender Firewall administration
+- Firewall configuration backup
+- TCP listener and UDP endpoint analysis
+- Windows service inspection and management
+- Legacy name-resolution protocol hardening
+- Inbound network traffic restrictions
+- Unnecessary service and discovery functionality reduction
+- Windows security policy configuration
+- Local security configuration verification
+- Security risk identification and mitigation
+
 ## Technologies and Tools
 
 | Technology or Tool | Application |
@@ -77,12 +96,19 @@ Each exercise includes structured documentation covering its scenario, objective
 | CVE and NVD | Vulnerability reference identification and supplementary validation |
 | HTTP and HTTPS | Web application communication security assessment |
 | TLS and X.509 Certificates | Certificate trust and expiration assessment |
+| Windows 10 Pro | Practical endpoint security configuration and hardening |
+| PowerShell | System, network, firewall, and service inspection |
+| Windows Defender Firewall | Firewall configuration backup and traffic restrictions |
+| Windows Services | Service inspection and configuration |
+| Windows Policy Settings | Security and update delivery configuration |
 
-The exercises include guided tool-related activities and interpretation of simulated tool output supplied by the training environment.
+The guided exercises include tool-related activities and interpretation of simulated tool output supplied by the training environment.
 
 The inclusion of a technology or tool does not necessarily indicate independent deployment, configuration, or administration of that technology.
 
-## Exercise Directory
+The Windows endpoint hardening project involved direct inspection and configuration of a personal Windows workstation.
+
+## Guided Cybersecurity Exercise Directory
 
 | ID | Exercise | Primary Focus |
 |---|---|---|
@@ -101,11 +127,46 @@ The inclusion of a technology or tool does not necessarily indicate independent 
 | 13 | [Vulnerability Remediation Planning](./13-vulnerability-remediation-planning/) | Remediation policies, software lifecycle risk, and CVE validation |
 | 14 | [Web Server Vulnerability and Remediation Assessment](./14-web-server-vulnerability-and-remediation-assessment/) | Session security, HTTP cookies, and TLS certificates |
 
-Each exercise directory contains its individual README and corresponding video recording.
+Each guided exercise directory contains its individual README and corresponding video recording.
+
+## Practical Security Projects
+
+### [Windows Endpoint Hardening](./windows-endpoint-hardening/)
+
+A practical preventive security hardening project performed on a personal Windows 10 Pro workstation.
+
+While investigating Ethernet connectivity instability, I conducted a proactive security configuration review to identify unnecessary network exposure, unused services, legacy name-resolution protocols, and unnecessary firewall exceptions.
+
+The project includes:
+
+- PowerShell-based inspection of network listeners, firewall rules, and running services.
+- Firewall configuration backup before applying changes.
+- Verification that Remote Desktop was already disabled.
+- Link-Local Multicast Name Resolution (LLMNR) hardening.
+- NetBIOS over TCP/IP restrictions on the physical Ethernet adapter.
+- Inbound Server Message Block (SMB) traffic restrictions.
+- Multicast DNS (mDNS) and Web Services Discovery (WS-Discovery) traffic restrictions.
+- Disabling unnecessary Windows discovery and printing services.
+- Restricting unused device-sharing and casting firewall exceptions.
+- Disabling peer-to-peer Windows Update distribution through Delivery Optimization policy.
+- Post-hardening local configuration verification.
+
+The configuration changes were intended to reduce unnecessary network exposure and attack surface while accounting for the workstation's intended use.
+
+The project documentation explains the security rationale, relevant protocols and port numbers, operational considerations, and verification limitations.
+
+The security hardening was preventive and was not established as a resolution of the original Ethernet connectivity issue or a response to a confirmed cyberattack.
+
+**Project resources:**
+
+- [Project README](./windows-endpoint-hardening/README.md)
+- [Windows Endpoint Hardening Documentation](./windows-endpoint-hardening/windows-endpoint-hardening.docx)
+
+This project is separate from the 14 guided cybersecurity training exercises.
 
 ## Investigation and Analysis Methodology
 
-The exercises collectively demonstrate a structured approach to security investigation and vulnerability assessment:
+The guided exercises collectively demonstrate a structured approach to security investigation and vulnerability assessment:
 
 1. Review the scenario and establish the investigation objectives.
 2. Identify relevant security evidence and information sources.
@@ -120,9 +181,21 @@ The exercises collectively demonstrate a structured approach to security investi
 
 The specific methodology varies according to the objectives and available evidence of each exercise.
 
+### Endpoint Hardening Methodology
+
+The practical Windows endpoint hardening project followed a separate configuration review and mitigation process:
+
+1. Review TCP listeners and UDP endpoints.
+2. Inspect existing firewall rules and running services.
+3. Identify unnecessary network-facing functionality.
+4. Back up the existing firewall configuration.
+5. Apply targeted security configuration changes.
+6. Verify firewall rules, service states, and listening ports locally.
+7. Document security rationale, operational considerations, and verification limitations.
+
 ## Documentation Standards
 
-Each exercise includes applicable sections covering:
+Each guided exercise includes applicable sections covering:
 
 - Exercise overview and scenario
 - Investigation objectives
@@ -141,9 +214,11 @@ The documentation distinguishes between directly observed evidence, accepted tra
 
 Where technical discrepancies or oversimplifications were identified in the training material, additional explanations are provided to distinguish the expected assessment answers from appropriate real-world security practices.
 
+The practical endpoint hardening project includes separate documentation describing the performed configuration changes, security rationale, operational considerations, and local verification scope.
+
 ## Supplementary Technical Analysis
 
-The portfolio extends beyond recording the accepted training assessment answers by examining the technical accuracy, limitations, and practical applicability of the supplied material.
+The guided cybersecurity exercises extend beyond recording the accepted training assessment answers by examining the technical accuracy, limitations, and practical applicability of the supplied material.
 
 Examples include:
 
@@ -160,7 +235,9 @@ These supplementary analyses are identified within the individual exercise docum
 
 ## Evidence and Validation
 
-The portfolio is supported by individual exercise documentation and recorded guided training exercises.
+### Guided Cybersecurity Exercises
+
+The guided training component is supported by individual exercise documentation and recorded guided training exercises.
 
 The recordings document the interpretation of supplied security evidence, selection of assessment answers, and completion of the corresponding exercises.
 
@@ -170,11 +247,25 @@ The supplementary documentation review addresses technical terminology, evidence
 
 Diagnostic command examples and proposed remediation procedures are explicitly distinguished from activities performed during the recorded exercises.
 
-Video evidence for all 14 completed guided cybersecurity training exercises is available within the corresponding exercise directories. These recordings supplement the technical documentation and demonstrate the practical analysis, investigation, assessment, and remediation planning performed during the exercises.
+Video evidence for all 14 completed guided cybersecurity training exercises is available within the corresponding exercise directories.
+
+### Practical Windows Endpoint Hardening
+
+The Windows endpoint hardening project is supported by a dedicated README and technical Word document.
+
+The supporting documentation summarizes the performed security configuration review, applied hardening controls, technical rationale, and local configuration verification.
+
+Verification included reviewing local firewall rules, service states, and network listeners.
+
+External port reachability, Windows Update functionality, and complete homelab functionality were not independently tested.
+
+The supporting documentation does not include raw PowerShell output or screenshots.
 
 ## Training and Certifications
 
-These exercises were completed as part of cybersecurity training and preparation for the CompTIA Cybersecurity Analyst (CySA+) CS0-003 certification.
+The guided cybersecurity exercises were completed as part of cybersecurity training and preparation for the CompTIA Cybersecurity Analyst (CySA+) CS0-003 certification.
+
+The practical Windows endpoint hardening project applies security concepts covered in CompTIA Security+ and CySA+.
 
 ### CompTIA Certifications Earned
 
@@ -195,8 +286,9 @@ This portfolio demonstrates technical and analytical skills relevant to:
 - Security Operations Center (SOC) Analyst
 - Cybersecurity Analyst
 - Vulnerability Management Support
+- Endpoint Security Support
 
-The exercises emphasize structured investigation, evidence-based reasoning, security risk awareness, technical documentation, and appropriate remediation planning.
+The portfolio emphasizes structured investigation, evidence-based reasoning, security risk awareness, preventive system hardening, technical documentation, and appropriate remediation planning.
 
 ## Related Portfolio Projects
 
@@ -222,16 +314,37 @@ Repository: `linux-system-administration`
 | Individual exercise documentation | 14 completed |
 | Supplementary technical analysis | Included where applicable |
 | Video evidence | 14 recordings published |
-| Repository organization | Complete |
+| Practical Windows endpoint hardening project | Completed |
+| Endpoint hardening documentation | Published |
+| Endpoint hardening local configuration verification | Completed |
+| Endpoint hardening external reachability testing | Not independently verified |
+| Endpoint hardening full functional regression testing | Not independently verified |
+| Repository organization | Current portfolio content organized |
+
+The portfolio is an ongoing professional development project and will continue to expand as additional practical security exercises and technical projects are completed.
 
 ## Scope and Limitations
 
-The exercises were completed within guided cybersecurity training environments using simulated security scenarios, supplied evidence, and assessment-based exercises.
+### Guided Cybersecurity Exercises
 
-The portfolio does not represent professional incident response engagements, independently deployed enterprise security infrastructure, or production vulnerability remediation.
+The guided exercises were completed within cybersecurity training environments using simulated security scenarios, supplied evidence, and assessment-based exercises.
+
+The guided exercises do not represent professional incident response engagements, independently deployed enterprise security infrastructure, or production vulnerability remediation.
 
 Some exercises involve interpreting supplied tool output rather than directly operating the corresponding security tools.
 
 Supplementary technical recommendations, remediation plans, and diagnostic command examples provide professional context and are not presented as independently executed activities.
 
 Successful training assessment results demonstrate completion of the supplied exercises rather than independent validation of production security control effectiveness.
+
+### Practical Windows Endpoint Hardening
+
+The endpoint hardening project represents preventive security configuration changes performed on a personal workstation.
+
+The project does not represent enterprise-wide endpoint deployment, professional incident response, or formal security compliance certification.
+
+The security hardening was not a confirmed resolution of the original Ethernet connectivity issue, nor was the connectivity issue established as evidence of a cyberattack.
+
+Verification was limited to local configuration inspection. External port reachability, Windows Update functionality, and complete homelab functionality were not independently tested.
+
+The applied controls were selected according to the workstation's intended use rather than applied as a universal Windows security baseline.
